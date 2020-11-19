@@ -1,4 +1,4 @@
-Notes from testing sessions.
+Notes from testing sessions.  
 **Ensure that during testing sessions, we have at least one user on Chrome, Firefox, and Safari**
 
 ## 11/10/2020 - EIEE session
