@@ -2,5 +2,5 @@
 
 ## 11/10/2020 - EIEE session
 
-Testing on EIEE project - https://mosaic.chpc.utah.edu/#/projects/82/
+Testing on EIEE project - https://mosaic.chpc.utah.edu/#/projects/82/  
 Family 43708, and 43710
