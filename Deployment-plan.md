@@ -4,7 +4,16 @@ Within [Sprint planning](https://github.com/iobio/gene.iobio.vue/projects/3) we 
 
 We'll have a reasonable set of issues (maybe 5-10) to be addressed in the next sprint/release. @alistairnward and @mvelinder will be mostly responsible for defining which issues are in the sprint and developers will help define scope and the effort required for each issue. For each issue we'll assign (under Assignees on the issue) the developer incorporating the changes and @mvelinder and @alistairnward (for testing later). Please also include a sufficient explanation of the issue and testing steps as they are needed. A group member without any previous knowledge of the issue should be able to come in and understand the issue and test it based solely on the information provided. 
 
-Within the Current sprint board, issues from the Next sprint column of the Sprint planning board will move to the `To do` column. From there, developers will take their assigned issues and move them to the `In progress` column. When the issues has been addressed, the developer will test on their localhost. If the issue requires feedback or quick testing, the developer can deploy it dev.gene or create a draft Pull request which will generate a quarantest link and tag the respective team members. 
+Within the Current sprint board, issues from the Next sprint column of the Sprint planning board will move to the `To do` column. From there, developers will take their assigned issues and move them to the `In progress` column. 
+
+Naming convention for feature/issue branches: `yourname_issue#_label`
+
+For example: 
+```
+tony_574_show_allele_counts_for_singleton
+```
+
+When the issues has been addressed, the developer will test on their localhost. If the issue requires feedback or quick testing, the developer can deploy it dev.gene or create a draft Pull request which will generate a quarantest link and tag the respective team members. 
 
 
 
