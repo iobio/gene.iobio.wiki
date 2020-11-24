@@ -12,3 +12,5 @@ Example of a test case:
 > * Add URL’s and launch
 > * Add gene F5
 > * Check if all tracks are visible
+
+If the functionality cannot be tested on quarantest, the developer has to specify that the Pull Request needs to be built locally and add the instructions on how to build the project.
