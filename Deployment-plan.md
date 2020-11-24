@@ -6,5 +6,5 @@ We'll have a reasonable set of issues (maybe 5-10) to be addressed in the next s
 
 Within the [Current sprint](https://github.com/iobio/gene.iobio.vue/projects/2) board, issues from the Next sprint column of the [Sprint planning](https://github.com/iobio/gene.iobio.vue/projects/3) board will move to the To do column. From there, developers will take their assigned issues and move them to the In progress column. When the issues has been addressed, the developer will test on their localhost and deploy to a testing branch via quarantest or to the staging environment. Code review from other developers here? Do we need to merge the pull request to deploy to quarantest or stage? Once on quarantest or stage, the developer will notify @alistairnward and/or @mvelinder for functional testing and move the issue to the Review in progress column. Once functional testing has been signed off on, the issue will be closed, pull request merged and deployed to production.
 
-dev.gene.iobio: pull request merged here and used for quick testing of issues
+dev.gene.iobio: pull request merged here and used for quick testing of issues  
 stage.gene.iobio: for final issue review
