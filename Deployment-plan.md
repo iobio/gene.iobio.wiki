@@ -4,7 +4,35 @@ Within [Sprint planning](https://github.com/iobio/gene.iobio.vue/projects/3) we 
 
 We'll have a reasonable set of issues (maybe 5-10) to be addressed in the next sprint/release. @alistairnward and @mvelinder will be mostly responsible for defining which issues are in the sprint and developers will help define scope and the effort required for each issue. For each issue we'll assign (under Assignees on the issue) the developer incorporating the changes and @mvelinder and @alistairnward (for testing later). Please also include a sufficient explanation of the issue and testing steps as they are needed. A group member without any previous knowledge of the issue should be able to come in and understand the issue and test it based solely on the information provided. 
 
-Within the [Current sprint](https://github.com/iobio/gene.iobio.vue/projects/2) board, issues from the Next sprint column of the [Sprint planning](https://github.com/iobio/gene.iobio.vue/projects/3) board will move to the To do column. From there, developers will take their assigned issues and move them to the In progress column. When the issues has been addressed, the developer will test on their localhost and deploy to a testing branch via quarantest or to the staging environment. Code review from other developers here? Do we need to merge the pull request to deploy to quarantest or stage? Once on quarantest or stage, the developer will notify @alistairnward and/or @mvelinder for functional testing and move the issue to the Review in progress column. Once functional testing has been signed off on, the issue will be closed, pull request merged and deployed to production.
+Within the Current sprint board, issues from the Next sprint column of the Sprint planning board will move to the `To do` column. From there, developers will take their assigned issues and move them to the `In progress` column. When the issues has been addressed, the developer will test on their localhost. If the issue requires feedback or quick testing, the developer can deploy it dev.gene or create a draft Pull request which will generate a quarantest link and tag the respective team members. 
 
-**dev.gene.iobio**: pull request merged here and used for quick testing of issues  
-**stage.gene.iobio**: for final issue review
+
+
+**Code reviews**: 
+
+If the issue is a simple task such as changing the style of a button, updating text, or fixing a bug the developer can merge the pull request directly into the `dev` branch without requesting for code review. 
+However, If the issue deals with a complex task such as adding a new feature or changing the behavior of the system, the developer can request code reviews from other developers and move the issue to `Code review` column. 
+
+Please refer to the “[Requesting code reviews](https://github.com/iobio/gene.iobio.vue/wiki/Requesting-for-code-reviews)” page for code review guidelines.
+
+
+The reviewer can test the functionality on quarantest and check the code on GitHub’s `Files changed` tab.
+If the functionality cannot be tested on quarantest, the developer has to specify that the Pull Request needs to be built locally. If everything looks satisfactory, the reviewer can approve the Pull request or request for changes.
+
+Once approved the developer can merge the PR to the `dev` branch. For issues that do not require code reviews, the developer can merge the PR directly to `dev` branch. This will trigger GitHub actions to deploy the merged branch to the staging environment (stage.gene). The developer now moves the issue to `Review in progress` column and notifies @alistairnward and/or @mvelinder for functional testing on stage.gene.iobio.io 
+
+Once functional testing has been signed off on, the issue will be moved to the `Reviewer approved` column. The developer can now close the issue. 
+
+
+**Summary:**
+* Functional testing: stage.gene
+* Code review testing: quarantest
+* Quick feedback: dev.gene (Developer deploys to dev.gene and asks a team member to check it)
+
+
+**New release deployment:**
+
+ When all the issues in a current sprint have completed the development and review process, the `dev` branch will be merged into the master branch and deployed to production. 
+
+Create a new “[Release](https://github.com/iobio/gene.iobio.vue/releases)” when a new version of gene.iobio is deployed to production and tag the release to the `master` branch.
+Also add references to the issues that were completed during the sprint in the description. 
