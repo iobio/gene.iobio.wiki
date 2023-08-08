@@ -1,14 +1,25 @@
 ## Advanced Mode
 
+![component_hierarch_advanced_interface](https://github.com/iobio/gene.iobio/assets/8420103/22a08af6-1dbd-4833-9b8e-06b51428e770)
+
+
 * GeneHome
   * Navigation
     * TypeAhead (gene search)
     * GenesMenu (copy/paste multiple genes)
+    
+      <img width="300" alt="genes_menu" src="https://github.com/iobio/gene.iobio/assets/8420103/0f16ff99-9f26-419a-bc97-4afda264c927">
+
     * PhenotypeSearch
+
     * FilesDialog
       * SampleData
         * SampleDataFile (variants)
         * SampleDataFile (alignments)
+      
+
+       <img width="600" alt="files_dialog" src="https://github.com/iobio/gene.iobio/assets/8420103/68ca6471-3248-4aa4-a7f0-8ed35bdf2161">
+
     * ImportVariants
     * ExportVariants
     * SettingsDialog
