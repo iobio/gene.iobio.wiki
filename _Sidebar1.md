@@ -2,11 +2,11 @@ Developer documentation
 
  * [Installation](https://github.com/iobio/gene.iobio/wiki/Installing)
 
- * [Different interfaces (modes)](https://github.com/iobio/gene.iobio/wiki/Modes)
+ * [The different interfaces (modes) of gene.iobio](https://github.com/iobio/gene.iobio/wiki/Modes)
 
- * [Hosted instances](https://github.com/iobio/gene.iobio/wiki/Host-environments)
+ * [Where is gene.iobio hosted?](https://github.com/iobio/gene.iobio/wiki/Host-environments)
 
- * Vue component hierarchy
+ * How the components are organized
 
    * [Advanced mode component hierarchy](https://github.com/iobio/gene.iobio/wiki/Advanced-mode-component-hierarchy)
    * Simplified mode for Nebula Genomics
