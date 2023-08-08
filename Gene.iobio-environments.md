@@ -28,7 +28,7 @@ The user interface of gene.iobio varies depending on the context it is run in. F
     <img width="600" alt="exhibit_edu_tour2" src="https://github.com/iobio/gene.iobio/assets/8420103/fe367e7a-f3ee-4588-8fb5-2a2ee7bf0417">
 
 ### Clin.iobio.
-Gene.iobio also runs within
+Gene.iobio also runs as an IFrame within Clin.iobio.
 
 
 <img width="600" alt="clin iobio" src="https://github.com/iobio/gene.iobio/assets/8420103/ce552d36-8802-4a0d-8da0-f619a8a090be">
