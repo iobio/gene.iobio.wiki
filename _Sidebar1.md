@@ -1,6 +1,6 @@
 Developer documentation
 
- * Building gene.iobio
+ * [Installation](https://github.com/iobio/gene.iobio/wiki/Installing)
 
  * [Different interfaces (modes)](https://github.com/iobio/gene.iobio/wiki/Modes)
 
