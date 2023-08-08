@@ -33,9 +33,3 @@ Gene.iobio also runs as an IFrame within Clin.iobio.
 
 <img width="600" alt="clin iobio" src="https://github.com/iobio/gene.iobio/assets/8420103/ce552d36-8802-4a0d-8da0-f619a8a090be">
 
-### Compute environments
-The gene.iobio client and the iobio backend are hosted in different compute environments:
-
-* Public (AWS)
-* Utah Mosaic
-* Nebula Personalized Genomics
