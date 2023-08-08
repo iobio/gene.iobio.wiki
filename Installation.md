@@ -1,6 +1,3 @@
-# Install
-Looking to collaborate or deploy gene.iobio at your academic institute? Contact us at iobioproject@gmail.com
-
 ## Install the client application
 
 Dependencies:
