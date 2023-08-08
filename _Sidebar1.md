@@ -2,9 +2,9 @@ Developer documentation
 
  * Building gene.iobio
 
- * Different interfaces (modes)
+ * [Different interfaces (modes)](https://github.com/iobio/gene.iobio/wiki/Modes)
 
- * Hosted instances
+ * [Hosted instances]
 
  * Vue component hierarchy
 
