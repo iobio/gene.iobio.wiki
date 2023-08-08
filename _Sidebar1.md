@@ -6,9 +6,9 @@ Developer documentation
 
  * [Where is gene.iobio hosted?](https://github.com/iobio/gene.iobio/wiki/Host-environments)
 
- * How the components are organized
+ * Component organization
 
-   * [Advanced mode component hierarchy](https://github.com/iobio/gene.iobio/wiki/Advanced-mode-component-hierarchy)
+   * [Advanced mode](https://github.com/iobio/gene.iobio/wiki/Advanced-mode-component-hierarchy)
    * Simplified mode for Nebula Genomics
    * Basic mode for MyGene2
 
