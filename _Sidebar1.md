@@ -4,7 +4,7 @@ Developer documentation
 
  * [Different interfaces (modes)](https://github.com/iobio/gene.iobio/wiki/Modes)
 
- * [Hosted instances]
+ * [Hosted instances](https://github.com/iobio/gene.iobio/wiki/Host-environments)
 
  * Vue component hierarchy
 
