@@ -18,8 +18,14 @@ The user interface of gene.iobio varies depending on the context it is run in. F
 
   <img width="600" alt="exhibit1" src="https://github.com/iobio/gene.iobio/assets/8420103/445688ea-85af-4026-bede-f9919b14ff2a">
   <img width="600" alt="exhibit2" src="https://github.com/iobio/gene.iobio/assets/8420103/3e22497a-7791-44d2-9ca4-8c26a7ef0ebb">
-   
+  
+  * Tour 1 (Look at family's variants associated with risk for colon cancer)
 
+  <img width="600" alt="exhibit_edu_tour1" src="https://github.com/iobio/gene.iobio/assets/8420103/33846479-5477-42a3-a16f-a1221d5297fc">
+
+  * Tour 2 (Drug sensitivity)
+
+  <img width="600" alt="exhibit_edu_tour2" src="https://github.com/iobio/gene.iobio/assets/8420103/fe367e7a-f3ee-4588-8fb5-2a2ee7bf0417">
 
 Gene.iobio also runs within Clin.iobio.
 
