@@ -5,33 +5,54 @@
 
 * GeneHome
   * Navigation
+    
+    <img width="1430" alt="navigation" src="https://github.com/iobio/gene.iobio/assets/8420103/6e0b28bc-0ad6-4981-a160-81fd3d067973">
+
     * TypeAhead (gene search)
+
+      <img width="197" alt="typeahead" src="https://github.com/iobio/gene.iobio/assets/8420103/46d16e14-5b7b-421c-a23a-45b2a011c630">
+
     * GenesMenu (copy/paste multiple genes)
     
       <img width="300" alt="genes_menu" src="https://github.com/iobio/gene.iobio/assets/8420103/0f16ff99-9f26-419a-bc97-4afda264c927">
 
     * PhenotypeSearch
 
+      <img width="472" alt="phenotype_search" src="https://github.com/iobio/gene.iobio/assets/8420103/3818da70-99bc-4dfb-b993-720bd530b6f1">
+
     * FilesDialog
+
+       <img width="600" alt="files_dialog" src="https://github.com/iobio/gene.iobio/assets/8420103/68ca6471-3248-4aa4-a7f0-8ed35bdf2161">
+
       * SampleData
         * SampleDataFile (variants)
         * SampleDataFile (alignments)
       
-
-       <img width="600" alt="files_dialog" src="https://github.com/iobio/gene.iobio/assets/8420103/68ca6471-3248-4aa4-a7f0-8ed35bdf2161">
-
     * ImportVariants
     * ExportVariants
     * SettingsDialog
+      
+      <img width="300" alt="settings" src="https://github.com/iobio/gene.iobio/assets/8420103/db415112-6503-449c-9d0c-c73afd474205">
+
     * Dialogs for disclaimer, terms of service, publications, citations
     * NavigationDrawer (left side panel, tabs)
       * GenePanel
       * FlaggedVariantsCard
     * NavigationDrawer (right side panel)
       * LegendPanel
+
+        <img width="200" alt="legend" src="https://github.com/iobio/gene.iobio/assets/8420103/f05d3b02-6bdf-4efc-a551-50d903e6967b">
+
     * NavigationDrawer (right side panel)
       * AlertPanel
+
+        <img width="350" alt="alert_panel" src="https://github.com/iobio/gene.iobio/assets/8420103/cdcf1a8d-1499-4dc8-9144-54b5bb96a36d">
+
+
   * Welcome
+
+    <img width="700" alt="welcome" src="https://github.com/iobio/gene.iobio/assets/8420103/1ec8ad15-3f3c-4f84-a401-1ec673c025b3">
+
   * Main content
    * GeneVariantsCard
      * GeneLinksMenu
