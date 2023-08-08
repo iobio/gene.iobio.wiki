@@ -10,19 +10,19 @@
 
     * TypeAhead (gene search)
 
-      <img width="197" alt="typeahead" src="https://github.com/iobio/gene.iobio/assets/8420103/46d16e14-5b7b-421c-a23a-45b2a011c630">
+      <img width="100" alt="typeahead" src="https://github.com/iobio/gene.iobio/assets/8420103/46d16e14-5b7b-421c-a23a-45b2a011c630">
 
     * GenesMenu (copy/paste multiple genes)
     
-      <img width="300" alt="genes_menu" src="https://github.com/iobio/gene.iobio/assets/8420103/0f16ff99-9f26-419a-bc97-4afda264c927">
+      <img width="150" alt="genes_menu" src="https://github.com/iobio/gene.iobio/assets/8420103/0f16ff99-9f26-419a-bc97-4afda264c927">
 
     * PhenotypeSearch
 
-      <img width="472" alt="phenotype_search" src="https://github.com/iobio/gene.iobio/assets/8420103/3818da70-99bc-4dfb-b993-720bd530b6f1">
+      <img width="230" alt="phenotype_search" src="https://github.com/iobio/gene.iobio/assets/8420103/3818da70-99bc-4dfb-b993-720bd530b6f1">
 
     * FilesDialog
 
-       <img width="600" alt="files_dialog" src="https://github.com/iobio/gene.iobio/assets/8420103/68ca6471-3248-4aa4-a7f0-8ed35bdf2161">
+       <img width="400" alt="files_dialog" src="https://github.com/iobio/gene.iobio/assets/8420103/68ca6471-3248-4aa4-a7f0-8ed35bdf2161">
 
       * SampleData
         * SampleDataFile (variants)
@@ -32,7 +32,7 @@
     * ExportVariants
     * SettingsDialog
       
-      <img width="300" alt="settings" src="https://github.com/iobio/gene.iobio/assets/8420103/db415112-6503-449c-9d0c-c73afd474205">
+      <img width="180" alt="settings" src="https://github.com/iobio/gene.iobio/assets/8420103/db415112-6503-449c-9d0c-c73afd474205">
 
     * Dialogs for disclaimer, terms of service, publications, citations
     * NavigationDrawer (left side panel, tabs)
@@ -41,54 +41,55 @@
     * NavigationDrawer (right side panel)
       * LegendPanel
 
-        <img width="200" alt="legend" src="https://github.com/iobio/gene.iobio/assets/8420103/f05d3b02-6bdf-4efc-a551-50d903e6967b">
+        <img width="100" alt="legend" src="https://github.com/iobio/gene.iobio/assets/8420103/c9bc78c7-1c55-45ee-8b57-5310dba0070a">
 
     * NavigationDrawer (right side panel)
       * AlertPanel
 
-        <img width="350" alt="alert_panel" src="https://github.com/iobio/gene.iobio/assets/8420103/cdcf1a8d-1499-4dc8-9144-54b5bb96a36d">
-
+        <img width="250" alt="alert_panel" src="https://github.com/iobio/gene.iobio/assets/8420103/1cb8df12-a601-4af8-bba4-f25b728bbd90">
 
   * Welcome
 
-    <img width="700" alt="welcome" src="https://github.com/iobio/gene.iobio/assets/8420103/1ec8ad15-3f3c-4f84-a401-1ec673c025b3">
+    <img width="400" alt="welcome" src="https://github.com/iobio/gene.iobio/assets/8420103/1ec8ad15-3f3c-4f84-a401-1ec673c025b3">
 
   * Main content
-   * GeneVariantsCard
-     * GeneLinksMenu
-     * GeneOMIMTable
-     * GenePubMedTable
-   * TranscriptCard
-     * TranscriptsMenu
-     * GeneViz
-   * VariantAllCard
-     * VariantToggle (filter by inheritance)
-     * VariantViz (called variants)
-     * VariantViz (loaded variants)
-     * BamTrack (alignment depth)
-     * GeneViz (selected transcript)
-     * OptionalTracksMenu
-     * VariantViz (mother)
-     * DepthViz (mother)
-     * VariantViz (father)
-     * DepthViz (father)
-     * VariantViz (clinvar)
-     * StackedBarChartViz (clinvar)
-   * VariantInspectCard
-     * VariantLinksMenu 
-     * VariantAliasesMenu 
-     * VariantInterpretation 
-     * GeneAssociationsDialog 
-     * VariantAfPopMenu 
-     * VariantInspectRow 
-     * VariantInspectQualityRow 
-     * VariantInspectInheritanceRow 
-     * DepthViz 
-     * GeneViz 
-     * PedigreeGenotypeViz 
-     * ConservationScoresViz 
-     * MultialignSeqViz
-     * VariantAssessment
-  * VariantNotesDialog
-  * SaveAnalyisPopup
-  * AppTour
+
+    * GeneVariantsCard
+      * GeneLinksMenu
+      * GeneOMIMTable
+      * GenePubMedTable
+    * TranscriptCard
+      * TranscriptsMenu
+      * GeneViz
+    * VariantAllCard
+      * VariantToggle (filter by inheritance)
+      * VariantViz (called variants)
+      * VariantViz (loaded variants)
+      * BamTrack (alignment depth)
+      * GeneViz (selected transcript)
+      * OptionalTracksMenu
+      * VariantViz (mother)
+      * DepthViz (mother)
+      * VariantViz (father)
+      * DepthViz (father)
+      * VariantViz (clinvar)
+      * StackedBarChartViz (clinvar)
+    * VariantInspectCard
+      * VariantLinksMenu 
+      * VariantAliasesMenu 
+      * VariantInterpretation 
+      * GeneAssociationsDialog 
+      * VariantAfPopMenu 
+      * VariantInspectRow 
+      * VariantInspectQualityRow 
+      * VariantInspectInheritanceRow 
+      * DepthViz 
+      * GeneViz 
+      * PedigreeGenotypeViz 
+      * ConservationScoresViz 
+      * MultialignSeqViz
+      * VariantAssessment
+  
+   * VariantNotesDialog
+   * SaveAnalyisPopup
+   * AppTour
