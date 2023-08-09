@@ -37,13 +37,13 @@
 
     * Dialogs for disclaimer, terms of service, publications, citations
     * NavigationDrawer (left side panel, tabs)
-      * GenePanel
+      * <a id="genes-panel">GenePanel
 
         **_NOTE: A GeneBadge is created for each DangerSummary_**
 
         <img width="317" alt="genes_panel" src="https://github.com/iobio/gene.iobio/assets/8420103/8d2a485c-8d1b-4e0c-96da-7738315ab570">
 
-      * FlaggedVariantsCard
+      * <a id="flagged-variants-card">FlaggedVariantsCard
 
          **_NOTE: Each entry in the expansion panel represents a flagged variant. The flagged variants are organized by Filter -> Gene ->      Variant in CohortModel.organizeVariantsByFilterAndGene()._**
   
