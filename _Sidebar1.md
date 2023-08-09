@@ -12,6 +12,8 @@ Developer documentation
        * [GenesPanel](https://github.com/iobio/gene.iobio/wiki/Advanced-mode-component-hierarchy#genes-panel)
        * [FlaggedVariantsCard](https://github.com/iobio/gene.iobio/wiki/Advanced-mode-component-hierarchy#flagged-variants-card)
      * [Main content](https://github.com/iobio/gene.iobio/wiki/Advanced-mode-component-hierarchy#main-content)
+       * [GeneVariantsCard](https://github.com/iobio/gene.iobio/wiki/Advanced-mode-component-hierarchy#gene-variants-card)
+       * [TranscriptCard](https://github.com/iobio/gene.iobio/wiki/Advanced-mode-component-hierarchy#transcript-card)
        * [VariantAllCard](https://github.com/iobio/gene.iobio/wiki/Advanced-mode-component-hierarchy#variant-all-card)
        * [VariantInspectCard](https://github.com/iobio/gene.iobio/wiki/Advanced-mode-component-hierarchy#variant-inspect-card)
   
