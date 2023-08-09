@@ -3,8 +3,8 @@
 ![component_hierarch_advanced_interface](https://github.com/iobio/gene.iobio/assets/8420103/22a08af6-1dbd-4833-9b8e-06b51428e770)
 
 
-* GeneHome
-  * Navigation
+* ## GeneHome
+  * ### Navigation
     
     <img width="1430" alt="navigation" src="https://github.com/iobio/gene.iobio/assets/8420103/6e0b28bc-0ad6-4981-a160-81fd3d067973">
 
@@ -61,13 +61,13 @@
 
         <img width="250" alt="alert_panel" src="https://github.com/iobio/gene.iobio/assets/8420103/1cb8df12-a601-4af8-bba4-f25b728bbd90">
 
-  * Welcome
+  * ### Welcome
 
     <img width="500" alt="welcome" src="https://github.com/iobio/gene.iobio/assets/8420103/1ec8ad15-3f3c-4f84-a401-1ec673c025b3">
 
-  * <a id="main-content"></a>Main content
+  * ### <a id="main-content"></a>Main content
 
-    * GeneVariantsCard
+    * ### <a id="gene-variants-card"></a>GeneVariantsCard
 
       <img width="700" alt="gene_variants_panel" src="https://github.com/iobio/gene.iobio/assets/8420103/8d7e2299-1116-46b0-aa9f-cab0f047492a">
 
@@ -77,7 +77,7 @@
 
 
 
-    * TranscriptCard
+    * ### <a id="transcript-card"></a>TranscriptCard
 
       <img width="700" alt="transcript_card" src="https://github.com/iobio/gene.iobio/assets/8420103/1a500e21-5c88-4cd9-94b2-9bf7b6bc1761">
 
@@ -85,7 +85,7 @@
       * TranscriptsMenu
       * GeneViz
 
-    * VariantAllCard
+    * ### <a id="variant-all-card"></a>VariantAllCard
 
       <img width="1144" alt="variant_all_card_expanded" src="https://github.com/iobio/gene.iobio/assets/8420103/76f8ca2c-bb47-4594-a580-615e1a251e2a">
 
@@ -113,7 +113,7 @@
       * StackedBarChartViz (clinvar)
 
 
-    * VariantInspectCard
+    * ### <a id="variant-inspect-card">VariantInspectCard
 
       <img width="900" alt="variant_inspect" src="https://github.com/iobio/gene.iobio/assets/8420103/aa782e5b-4627-48c1-a851-577375fac533">
 
@@ -132,8 +132,8 @@
       * MultialignSeqViz
 
   
-   * VariantNotesDialog
+   * ### VariantNotesDialog
 
      <img width="600" alt="variant_notes_dialog" src="https://github.com/iobio/gene.iobio/assets/8420103/66856d36-d6ae-49b8-a4e0-e0734f03839e">   
 
-   * SaveAnalyisPopup (only shows when launched from Mosaic when user clicks on SaveAnalysisButton
+   * ### SaveAnalyisPopup (only shows when launched from Mosaic when user clicks on SaveAnalysisButton
