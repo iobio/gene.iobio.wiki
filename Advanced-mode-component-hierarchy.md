@@ -20,7 +20,7 @@
 
       <img width="400" alt="phenotype_search" src="https://github.com/iobio/gene.iobio/assets/8420103/3818da70-99bc-4dfb-b993-720bd530b6f1">
 
-    * FilesDialog
+    * ### <a id="files-dialog">FilesDialog
 
        <img width="700" alt="files_dialog" src="https://github.com/iobio/gene.iobio/assets/8420103/68ca6471-3248-4aa4-a7f0-8ed35bdf2161">
 
@@ -37,13 +37,13 @@
 
     * Dialogs for disclaimer, terms of service, publications, citations
     * NavigationDrawer (left side panel, tabs)
-      * <a id="genes-panel">GenePanel
+      * ### <a id="genes-panel">GenesPanel
 
         **_NOTE: A GeneBadge is created for each DangerSummary_**
 
         <img width="317" alt="genes_panel" src="https://github.com/iobio/gene.iobio/assets/8420103/8d2a485c-8d1b-4e0c-96da-7738315ab570">
 
-      * <a id="flagged-variants-card">FlaggedVariantsCard
+      * ### <a id="flagged-variants-card">FlaggedVariantsCard
 
          **_NOTE: Each entry in the expansion panel represents a flagged variant. The flagged variants are organized by Filter -> Gene ->      Variant in CohortModel.organizeVariantsByFilterAndGene()._**
   
