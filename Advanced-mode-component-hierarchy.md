@@ -66,11 +66,16 @@
     * TranscriptCard
       * TranscriptsMenu
       * GeneViz
+
+
+      <img width="700" alt="transcript_card" src="https://github.com/iobio/gene.iobio/assets/8420103/1a500e21-5c88-4cd9-94b2-9bf7b6bc1761">
+
+
     * VariantAllCard
       * VariantToggle (filter by inheritance)
       * VariantViz (called variants)
       * VariantViz (loaded variants)
-      * BamTrack (alignment depth)
+      * DepthViz (alignment depth)
       * GeneViz (selected transcript)
       * OptionalTracksMenu
       * VariantViz (mother)
@@ -79,6 +84,10 @@
       * DepthViz (father)
       * VariantViz (clinvar)
       * StackedBarChartViz (clinvar)
+
+
+
+
     * VariantInspectCard
       * VariantLinksMenu 
       * VariantAliasesMenu 
