@@ -58,6 +58,11 @@
       * GeneLinksMenu
       * GeneOMIMTable
       * GenePubMedTable
+
+
+      <img width="700" alt="gene_variants_panel" src="https://github.com/iobio/gene.iobio/assets/8420103/8d7e2299-1116-46b0-aa9f-cab0f047492a">
+
+
     * TranscriptCard
       * TranscriptsMenu
       * GeneViz
