@@ -10,8 +10,10 @@ Developer documentation
 
    * [Advanced mode](https://github.com/iobio/gene.iobio/wiki/Advanced-mode-component-hierarchy)
      * [Navigation](https://github.com/iobio/gene.iobio/wiki/Advanced-mode-component-hierarchy#navigation)
+
        * [Navigation](https://github.com/iobio/gene.iobio/wiki/Advanced-mode-component-hierarchy#genes-panel)
        * [Navigation](https://github.com/iobio/gene.iobio/wiki/Advanced-mode-component-hierarchy#flagged-variants-card)
+
      * [Main content](https://github.com/iobio/gene.iobio/wiki/Advanced-mode-component-hierarchy#main-content)
        * [VariantAllCard](https://github.com/iobio/gene.iobio/wiki/Advanced-mode-component-hierarchy#variant-all-card)
        * [VariantInspectCard](https://github.com/iobio/gene.iobio/wiki/Advanced-mode-component-hierarchy#variant-inspect-card)
