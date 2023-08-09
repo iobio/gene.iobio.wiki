@@ -7,7 +7,6 @@ Developer documentation
  * [Where is gene.iobio hosted?](https://github.com/iobio/gene.iobio/wiki/Host-environments)
 
  * Component organization
-
    * [Advanced mode](https://github.com/iobio/gene.iobio/wiki/Advanced-mode-component-hierarchy)
      * [Navigation](https://github.com/iobio/gene.iobio/wiki/Advanced-mode-component-hierarchy#navigation)
        * [GenesPanel](https://github.com/iobio/gene.iobio/wiki/Advanced-mode-component-hierarchy#genes-panel)
