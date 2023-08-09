@@ -27,7 +27,8 @@
       * SampleData
         * SampleDataFile (variants)
         * SampleDataFile (alignments)
-      
+
+    * SaveAnalysisButton (only shows when launched from Mosaic)  
     * ImportVariants
     * ExportVariants
     * SettingsDialog
@@ -109,5 +110,7 @@
       <img width="900" alt="variant_inspect" src="https://github.com/iobio/gene.iobio/assets/8420103/aa782e5b-4627-48c1-a851-577375fac533">
   
    * VariantNotesDialog
-   * SaveAnalyisPopup
-   * AppTour
+
+     <img width="600" alt="variant_notes_dialog" src="https://github.com/iobio/gene.iobio/assets/8420103/66856d36-d6ae-49b8-a4e0-e0734f03839e">   
+
+   * SaveAnalyisPopup (only shows when launched from Mosaic when user clicks on SaveAnalysisButton
