@@ -65,7 +65,7 @@
 
     <img width="500" alt="welcome" src="https://github.com/iobio/gene.iobio/assets/8420103/1ec8ad15-3f3c-4f84-a401-1ec673c025b3">
 
-  * Main content
+  * <a id="main-content"></a>Main content
 
     * GeneVariantsCard
 
