@@ -9,6 +9,7 @@ Developer documentation
  * Component organization
 
    * [Advanced mode](https://github.com/iobio/gene.iobio/wiki/Advanced-mode-component-hierarchy)
+     * [Main content](https://github.com/iobio/gene.iobio/wiki/Advanced-mode-component-hierarchy/main-content)
    * Simplified mode for Nebula Genomics
    * Basic mode for MyGene2
 
