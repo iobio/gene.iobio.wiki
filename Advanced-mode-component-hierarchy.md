@@ -85,14 +85,11 @@
       * VariantViz (clinvar)
       * StackedBarChartViz (clinvar)
 
-
       <img width="1144" alt="variant_all_card_expanded" src="https://github.com/iobio/gene.iobio/assets/8420103/76f8ca2c-bb47-4594-a580-615e1a251e2a">
-
 
       <img width="1144" alt="variant_all_card_clinvar_stackedbar1" src="https://github.com/iobio/gene.iobio/assets/8420103/882a5a2e-cd34-47e7-896e-23490848d1bf">
 
       <img width="1146" alt="variant_all_stackedbar2" src="https://github.com/iobio/gene.iobio/assets/8420103/9f0c651c-496d-48b1-a83b-712f033a5f5f">
-
 
     * VariantInspectCard
       * VariantLinksMenu 
