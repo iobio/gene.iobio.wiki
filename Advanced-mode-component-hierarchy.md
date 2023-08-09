@@ -105,7 +105,8 @@
       * PedigreeGenotypeViz 
       * ConservationScoresViz 
       * MultialignSeqViz
-      * VariantAssessment
+
+      <img width="1116" alt="variant_inspect" src="https://github.com/iobio/gene.iobio/assets/8420103/aa782e5b-4627-48c1-a851-577375fac533">
   
    * VariantNotesDialog
    * SaveAnalyisPopup
