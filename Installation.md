@@ -26,7 +26,15 @@ Launch on your localhost
 @ [http://localhost:4026](http://localhost:4026).
 
 ## Updating
-Client-side updates can be retrieved using `npm run webpack`.
+Client-side updates can be retrieved using `npm run webpack` rather than `npm run build`.
+```
+npm install
+npm run webpack
+```
+Then *_in another terminal instance_
+```
+npm start
+```
 
 ## Install the server application
 For help with local installs that include the server and backend computational tools, please contact iobioproject@gmail.com
