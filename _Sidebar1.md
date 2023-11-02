@@ -20,3 +20,5 @@ Developer documentation
    * Simplified mode for Nebula Genomics
    * Basic mode for MyGene2
 
+* [Deploying gene.iobio to production](https://github.com/iobio/gene.iobio/wiki/Deploying-gene.iobio-to-production)
+
