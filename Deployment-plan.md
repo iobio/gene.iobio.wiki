@@ -46,4 +46,4 @@ Once functional testing has been signed off on, the issue will be moved to the `
 Create a new “[Release](https://github.com/iobio/gene.iobio.vue/releases)” when a new version of gene.iobio is deployed to production and tag the release to the `master` branch.
 Also add references to the issues that were completed during the sprint in the description. 
 
-Please complete the tasks outlined in [Deploing gene.iobio to production AWS](Deploying-gene.iobio-to-production)
+Please complete the tasks outlined in [Deploing gene.iobio to production](Deploying-gene.iobio-to-production)
